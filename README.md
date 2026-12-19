@@ -1,4 +1,3 @@
-# jigar_portfolio
 # Jigar Kalariya — Developer Portfolio
 
 Responsive dark-themed portfolio built with Next.js App Router, TypeScript, Tailwind CSS v4 and Framer Motion.
